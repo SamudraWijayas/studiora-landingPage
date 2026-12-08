@@ -1,0 +1,204 @@
+"use client";
+
+import { useState } from "react";
+import { Check, Sparkles, Star } from "lucide-react";
+import Reveal from "./Reveal";
+
+const tiers = [
+  // {
+  //   name: "Free (Trial)",
+  //   tagline: "Coba dulu, bayar nanti",
+  //   monthly: "Rp0",
+  //   yearly: "Rp0",
+  //   yearlyNote: "selamanya",
+  //   duration: "Uji coba 30 hari",
+  //   features: [
+  //     "Manajemen siswa & kelas",
+  //     "Jadwal pelajaran",
+  //     "Sistem absensi",
+  //   ],
+  //   cta: "Mulai Gratis",
+  //   highlighted: false,
+  //   free: true,
+  // },
+  {
+    name: "Starter",
+    tagline: "Untuk sekolah yang baru mulai",
+    monthly: "Rp199.000",
+    yearly: "Rp1.990.000",
+    yearlyNote: "/tahun (hemat 2 bulan)",
+    duration: "Diperpanjang per 30 hari",
+    features: [
+      "Semua fitur paket Free",
+      "Jurnal mengajar",
+      "Perangkat ajar (modul ajar)",
+      "Pembayaran manual",
+    ],
+    cta: "Pilih Starter",
+    highlighted: false,
+    free: false,
+  },
+  {
+    name: "Standard",
+    tagline: "Paling populer untuk yayasan berkembang",
+    monthly: "Rp399.000",
+    yearly: "Rp3.990.000",
+    yearlyNote: "/tahun (hemat 2 bulan)",
+    duration: "Diperpanjang per 30 hari",
+    features: [
+      "Semua fitur paket Starter",
+      "Sistem penagihan SPP",
+      "Rapor akademik digital",
+      "Manajemen kantin (merchant)",
+      "Acara kalender sekolah",
+    ],
+    cta: "Pilih Standard",
+    highlighted: true,
+    free: false,
+  },
+  {
+    name: "Premium",
+    tagline: "Fitur lengkap tanpa kompromi",
+    monthly: "Rp699.000",
+    yearly: "Rp6.990.000",
+    yearlyNote: "/tahun (hemat 2 bulan)",
+    duration: "Diperpanjang per 30 hari",
+    features: [
+      "Semua fitur paket Standard",
+      "Ujian online (CBT)",
+      "Sistem tugas",
+      "Wallet siswa",
+      "Pembayaran online (gateway)",
+    ],
+    cta: "Pilih Premium",
+    highlighted: false,
+    free: false,
+  },
+];
+
+export default function Pricing() {
+  const [yearly, setYearly] = useState(false);
+
+  return (
+    <section id="harga" className="scroll-mt-20 bg-slate-50 py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <Reveal className="mx-auto max-w-2xl text-center">
+          <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
+            Harga
+          </p>
+          <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            Harga jujur, tanpa biaya tersembunyi
+          </h2>
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
+            Mulai gratis 30 hari tanpa kartu kredit. Upgrade kapan saja saat
+            yayasan siap bertumbuh.
+          </p>
+
+          <div className="mt-8 inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white p-1">
+            <button
+              type="button"
+              onClick={() => setYearly(false)}
+              className={`rounded-full px-5 py-2 text-sm font-semibold transition-colors ${
+                !yearly
+                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(22,163,74,0.3)]"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+              aria-pressed={!yearly}
+            >
+              Bulanan
+            </button>
+            <button
+              type="button"
+              onClick={() => setYearly(true)}
+              className={`flex items-center gap-1.5 rounded-full px-5 py-2 text-sm font-semibold transition-colors ${
+                yearly
+                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(22,163,74,0.3)]"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+              aria-pressed={yearly}
+            >
+              Tahunan
+              <span
+                className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
+                  yearly ? "bg-white/20 text-white" : "bg-primary-100 text-primary-700"
+                }`}
+              >
+                −20%
+              </span>
+            </button>
+          </div>
+        </Reveal>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          {tiers.map((tier, i) => (
+            <Reveal key={tier.name} delay={i * 80}>
+              <div
+                className={`relative flex h-full flex-col rounded-2xl border bg-white p-6 ${
+                  tier.highlighted
+                    ? "border-primary-500 shadow-[0_16px_48px_-16px_rgba(22,163,74,0.35)] lg:-translate-y-2"
+                    : "border-slate-200"
+                }`}
+              >
+                {tier.highlighted && (
+                  <span className="absolute -top-3.5 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-primary-600 px-4 py-1.5 text-xs font-bold text-white shadow-[0_4px_12px_rgba(22,163,74,0.4)]">
+                    <Sparkles className="h-3 w-3" /> PALING POPULER
+                  </span>
+                )}
+
+                <h3 className="text-lg font-bold text-slate-900">{tier.name}</h3>
+                <p className="mt-1 min-h-10 text-sm text-slate-500">
+                  {tier.tagline}
+                </p>
+
+                <div className="mt-4">
+                  <span className="text-3xl font-extrabold tracking-tight text-slate-900">
+                    {tier.free ? tier.monthly : yearly ? tier.yearly : tier.monthly}
+                  </span>
+                  {!tier.free && (
+                    <span className="text-sm font-medium text-slate-500">
+                      {yearly ? tier.yearlyNote : "/bulan"}
+                    </span>
+                  )}
+                </div>
+                <p className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600">
+                  {tier.duration}
+                </p>
+
+                <ul className="mt-5 flex-1 space-y-2.5">
+                  {tier.features.map((feature) => (
+                    <li key={feature} className="flex items-start gap-2.5 text-sm text-slate-600">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary-600" />
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+
+                <a
+                  href="#"
+                  className={`mt-6 block rounded-xl px-4 py-3 text-center text-sm font-bold transition-all ${
+                    tier.highlighted
+                      ? "bg-primary-600 text-white shadow-[0_4px_16px_rgba(22,163,74,0.35)] hover:bg-primary-700"
+                      : tier.free
+                        ? "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
+                        : "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
+                  }`}
+                >
+                  {tier.cta}
+                </a>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal className="mt-10 text-center text-sm text-slate-500">
+          Semua paket sudah termasuk portal orang tua, laporan Excel, dan
+          integrasi Dapodik. Harga belum termasuk PPN.
+          <a href="#" className="ml-1 font-semibold text-primary-600 hover:underline">
+            Hubungi tim kami
+          </a>{" "}
+          untuk kapasitas di atas 5.000 siswa.
+        </Reveal>
+      </div>
+    </section>
+  );
+}
