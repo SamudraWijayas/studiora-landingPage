@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import Reveal from "./Reveal";
+import { WHATSAPP_URL } from "@/lib/site";
 
 const faqs = [
   {
@@ -36,7 +37,7 @@ export default function FAQ() {
 
   return (
     <section id="faq" className="scroll-mt-20 bg-white py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
           <Reveal>
             <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
@@ -49,7 +50,9 @@ export default function FAQ() {
               Belum menemukan jawabannya? Tim kami siap membantu.
             </p>
             <a
-              href="#"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-4 inline-block text-sm font-bold text-primary-600 hover:underline"
             >
               Hubungi kami →

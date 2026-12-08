@@ -28,7 +28,7 @@ const steps = [
 export default function HowItWorks() {
   return (
     <section id="cara-kerja" className="scroll-mt-20 bg-slate-50 py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
             Cara Kerja

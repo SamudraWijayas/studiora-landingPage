@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Sparkles, Star } from "lucide-react";
+import { Check, Sparkles } from "lucide-react";
 import Reveal from "./Reveal";
+import { WHATSAPP_URL } from "@/lib/site";
 
 const tiers = [
   // {
@@ -81,7 +82,7 @@ export default function Pricing() {
 
   return (
     <section id="harga" className="scroll-mt-20 bg-slate-50 py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
             Harga
@@ -174,7 +175,9 @@ export default function Pricing() {
                 </ul>
 
                 <a
-                  href="#"
+                  href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                   className={`mt-6 block rounded-xl px-4 py-3 text-center text-sm font-bold transition-all ${
                     tier.highlighted
                       ? "bg-primary-600 text-white shadow-[0_4px_16px_rgba(22,163,74,0.35)] hover:bg-primary-700"
@@ -193,7 +196,9 @@ export default function Pricing() {
         <Reveal className="mt-10 text-center text-sm text-slate-500">
           Semua paket sudah termasuk portal orang tua, laporan Excel, dan
           integrasi Dapodik. Harga belum termasuk PPN.
-          <a href="#" className="ml-1 font-semibold text-primary-600 hover:underline">
+          <a href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer" className="ml-1 font-semibold text-primary-600 hover:underline">
             Hubungi tim kami
           </a>{" "}
           untuk kapasitas di atas 5.000 siswa.

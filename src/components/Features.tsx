@@ -99,7 +99,7 @@ const features: Feature[] = [
 export default function Features() {
   return (
     <section id="fitur" className="scroll-mt-20 bg-white py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
             Fitur

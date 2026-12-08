@@ -1,5 +1,6 @@
 import { ArrowRight, Check } from "lucide-react";
 import Reveal from "./Reveal";
+import { WHATSAPP_URL } from "@/lib/site";
 
 const trustedBy = [
   "Yayasan Al-Hikmah",
@@ -22,7 +23,7 @@ export default function Hero() {
     <section className="relative overflow-hidden">
       <div className="grid-pattern hero-glow absolute inset-0" aria-hidden="true" />
 
-      <div className="relative mx-auto max-w-6xl px-4 pt-20 pb-16 sm:px-6 sm:pt-28 sm:pb-20">
+      <div className="relative mx-auto max-w-7xl px-4 pt-20 pb-16 sm:px-6 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-3xl text-center">
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-primary-200 bg-primary-50 px-4 py-1.5 text-xs font-semibold text-primary-700">
@@ -52,17 +53,19 @@ export default function Hero() {
           <Reveal delay={240}>
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
-                href="#harga"
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center gap-2 rounded-xl bg-primary-600 px-7 py-3.5 text-base font-semibold text-white shadow-[0_4px_16px_rgba(22,163,74,0.35)] transition-all hover:bg-primary-700 hover:shadow-[0_6px_24px_rgba(22,163,74,0.45)]"
               >
-                Mulai Gratis 30 Hari
+                Konsultasi Gratis via WhatsApp
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </a>
               <a
-                href="#cara-kerja"
+                href="/paket"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-7 py-3.5 text-base font-semibold text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-50"
               >
-                Lihat Cara Kerja
+                Lihat Paket &amp; Harga
               </a>
             </div>
             <p className="mt-4 flex items-center justify-center gap-2 text-sm text-slate-500">
