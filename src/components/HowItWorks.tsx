@@ -1,27 +1,47 @@
-import { UserPlus, Upload, Rocket } from "lucide-react";
+import {
+  MessageCircle,
+  MailCheck,
+  CreditCard,
+  Building2,
+  Upload,
+} from "lucide-react";
 import Reveal from "./Reveal";
 
 const steps = [
   {
     num: "01",
-    icon: UserPlus,
-    title: "Daftar & Atur Yayasan",
+    icon: MessageCircle,
+    title: "Chat Admin & Kirim Email",
     description:
-      "Buat akun gratis 30 hari, isi profil yayasan, tambahkan unit sekolah (SD, SMP, SMA), dan tentukan tahun ajaran aktif.",
+      "Hubungi admin via WhatsApp dan kirimkan alamat email yayasan. Admin akan mengirimkan undangan akses ke email Anda.",
   },
   {
     num: "02",
-    icon: Upload,
-    title: "Impor Data Sekolah",
+    icon: MailCheck,
+    title: "Registrasi via Link Email",
     description:
-      "Unggah daftar siswa dan guru dari template Excel, atau tarik langsung dari Dapodik — lalu susun rombel dan jadwal.",
+      "Buka email undangan dari Studiora, klik link registrasi yang dikirimkan, lalu lengkapi pendaftaran akun yayasan.",
   },
   {
     num: "03",
-    icon: Rocket,
-    title: "Aktifkan Modul",
+    icon: CreditCard,
+    title: "Pilih Paket Langganan",
     description:
-      "Nyalakan absensi perangkat/QR, penagihan SPP, kantin cashless, atau CBT sesuai paket — undang orang tua ke portal, sekolah langsung beroperasi.",
+      "Pilih paket atau plan berlangganan sesuai kebutuhan sekolah untuk mengaktifkan fitur-fitur yang ingin digunakan.",
+  },
+  {
+    num: "04",
+    icon: Building2,
+    title: "Tambahkan Unit Sekolah",
+    description:
+      "Tambahkan unit pendidikan di bawah yayasan (SD, SMP, SMA, atau kampus) beserta pengaturan tahun ajaran aktif.",
+  },
+  {
+    num: "05",
+    icon: Upload,
+    title: "Impor Data Sekolah",
+    description:
+      "Unggah data siswa, guru, dan rombel lewat template Excel atau tarik langsung dari Dapodik — sekolah siap beroperasi.",
   },
 ];
 
@@ -34,25 +54,25 @@ export default function HowItWorks() {
             Cara Kerja
           </p>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-            Siap jalan dalam tiga langkah
+            Mulai dalam lima langkah mudah
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-slate-600">
-            Tidak perlu tim IT atau migrasi berbulan-bulan. Rata-rata yayasan
-            selesai setup dalam satu hari.
+            Tidak perlu tim IT atau migrasi berbulan-bulan. Tim kami pandu dari
+            undangan hingga data siap jalan.
           </p>
         </Reveal>
 
-        <div className="relative mt-16 grid gap-10 md:grid-cols-3">
+        <div className="relative mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           {/* Connector line */}
           <div
-            className="absolute top-8 left-[calc(16.66%+2rem)] right-[calc(16.66%+2rem)] hidden h-px bg-linear-to-r from-primary-200 via-accent-400 to-primary-200 md:block"
+            className="absolute top-8 left-[calc(10%+2rem)] right-[calc(10%+2rem)] hidden h-px bg-gradient-to-r from-primary-200 via-accent-400 to-primary-200 lg:block"
             aria-hidden="true"
           />
 
           {steps.map((step, i) => {
             const Icon = step.icon;
             return (
-              <Reveal key={step.num} delay={i * 120} className="relative">
+              <Reveal key={step.num} delay={i * 100} className="relative">
                 <div className="flex flex-col items-center text-center">
                   <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-primary-200 bg-white shadow-[0_4px_16px_-4px_rgba(1,70,79,0.25)]">
                     <Icon className="h-6 w-6 text-primary-600" strokeWidth={2} />
@@ -60,7 +80,7 @@ export default function HowItWorks() {
                       {step.num}
                     </span>
                   </span>
-                  <h3 className="mt-5 text-lg font-bold text-slate-900">
+                  <h3 className="mt-5 text-base font-bold text-slate-900">
                     {step.title}
                   </h3>
                   <p className="mt-2 max-w-xs text-sm leading-relaxed text-slate-600">
