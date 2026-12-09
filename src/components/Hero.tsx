@@ -34,7 +34,7 @@ export default function Hero() {
           aria-hidden="true"
         >
           {/* Kiri Atas: Kartu Kehadiran Siswa */}
-          <div className="absolute -left-28 top-10 hidden rotate-6 scale-75 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_16px_40px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm sm:block md:-left-16 lg:left-4 lg:top-16 lg:scale-95 xl:left-8">
+          <div className="absolute -left-28 top-10 rotate-6 scale-75 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_16px_40px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm sm:block md:-left-16 lg:left-4 lg:top-16 lg:scale-95 xl:left-8">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-600 text-white">
                 <UserCheck className="h-5 w-5" />
@@ -53,7 +53,7 @@ export default function Hero() {
           </div>
 
           {/* Kiri Tengah: Mini Stat Kehadiran */}
-          <div className="absolute -left-24 top-[44%] hidden -rotate-12 scale-75 rounded-2xl border border-primary-100 bg-white/95 p-3.5 shadow-[0_16px_36px_-12px_rgba(1,70,79,0.16)] backdrop-blur-sm lg:left-10 lg:block lg:scale-95 xl:left-16">
+          <div className="absolute -left-24 top-[44%] -rotate-12 scale-75 rounded-2xl border border-primary-100 bg-white/95 p-3.5 shadow-[0_16px_36px_-12px_rgba(1,70,79,0.16)] backdrop-blur-sm lg:left-10 lg:block lg:scale-95 xl:left-16">
             <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
               Kehadiran Hari Ini
             </p>
@@ -95,7 +95,7 @@ export default function Hero() {
           </div>
 
           {/* Tengah Bawah: Mini Chart Penerimaan SPP (menyembul dari bawah) */}
-          <div className="absolute -bottom-16 left-1/2 hidden w-80 -translate-x-1/2 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_20px_50px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm lg:block">
+          <div className="absolute -bottom-16 left-1/2  w-80 -translate-x-1/2 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_20px_50px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm lg:block">
             <div className="flex items-center justify-between">
               <p className="text-[11px] font-bold text-slate-700">
                 Penerimaan SPP 12 Bulan
@@ -120,7 +120,7 @@ export default function Hero() {
           </div>
 
           {/* Kanan Atas: Rapor Digital Card */}
-          <div className="absolute -right-28 top-12 hidden rotate-6 scale-75 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_16px_40px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm sm:block md:-right-16 lg:right-6 lg:top-16 lg:scale-95 xl:right-10">
+          <div className="absolute -right-18 top-12 rotate-6 scale-75 rounded-2xl border border-slate-200/90 bg-white/95 p-4 shadow-[0_16px_40px_-12px_rgba(1,70,79,0.18)] backdrop-blur-sm sm:block md:-right-16 lg:right-6 lg:top-16 lg:scale-95 xl:right-10">
             <div className="flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent-500 text-primary-950">
                 <GraduationCap className="h-5 w-5" />
