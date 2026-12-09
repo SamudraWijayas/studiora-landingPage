@@ -208,14 +208,14 @@ export default function Hero() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex h-12 items-center gap-2 rounded-full bg-primary-600 px-7 text-sm font-semibold text-white shadow-[0_4px_16px_rgba(1,70,79,0.3)] transition-all hover:bg-primary-700 hover:shadow-[0_6px_24px_rgba(1,70,79,0.4)]"
+                className="group inline-flex h-12 items-center gap-2 rounded-xl bg-primary-600 px-7 text-sm font-semibold text-white shadow-[0_4px_16px_rgba(1,70,79,0.3)] transition-all hover:bg-primary-700 hover:shadow-[0_6px_24px_rgba(1,70,79,0.4)]"
               >
                 Konsultasi Gratis
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </a>
               <a
                 href="/paket"
-                className="inline-flex h-12 items-center gap-2 rounded-full border border-slate-200 bg-white px-7 text-sm font-semibold text-slate-800 shadow-xs transition-colors hover:border-primary-300 hover:bg-primary-50/50"
+                className="inline-flex h-12 items-center gap-2 rounded-xl border border-slate-200 bg-white px-7 text-sm font-semibold text-slate-800 shadow-xs transition-colors hover:border-primary-300 hover:bg-primary-50/50"
               >
                 Lihat Paket &amp; Harga
               </a>
@@ -230,7 +230,7 @@ export default function Hero() {
       </div>
 
       {/* Trusted by strip */}
-      <div className="relative border-t border-slate-100 bg-white/80 py-10 backdrop-blur-sm">
+      {/* <div className="relative border-t border-slate-100 bg-white/80 py-10 backdrop-blur-sm">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal>
             <p className="text-center text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">
@@ -248,7 +248,7 @@ export default function Hero() {
             </div>
           </Reveal>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }
