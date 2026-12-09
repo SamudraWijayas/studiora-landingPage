@@ -9,7 +9,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Studiora — Sistem Manajemen Yayasan Sekolah",
+  title: "Studiora | Sistem Manajemen Yayasan Sekolah",
   description:
     "Absensi, keuangan, rapor, ekstrakurikuler, hingga portal orang tua dalam satu sistem. Terintegrasi Dapodik dan siap untuk multi-unit yayasan.",
   keywords: [

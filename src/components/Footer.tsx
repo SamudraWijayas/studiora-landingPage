@@ -7,7 +7,7 @@ export function CTA() {
   return (
     <section id="cta" className="bg-white px-4 pb-24 sm:px-6">
       <Reveal>
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-gradient-to-br from-primary-700 via-primary-800 to-primary-950 px-6 py-16 text-center sm:px-12">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-linear-to-br from-primary-700 via-primary-800 to-primary-950 px-6 py-16 text-center sm:px-12">
           <div className="grid-pattern-dark absolute inset-0" aria-hidden="true" />
           <div
             className="absolute -top-24 left-1/2 h-64 w-xl -translate-x-1/2 rounded-full bg-primary-400/20 blur-3xl"
