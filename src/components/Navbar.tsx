@@ -51,7 +51,7 @@ export default function Navbar() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-4 py-2 text-sm font-semibold text-white shadow-[0_2px_8px_rgba(22,163,74,0.3)] transition-colors hover:bg-primary-700"
+            className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-4 py-2 text-sm font-semibold text-white shadow-[0_2px_8px_rgba(1,70,79,0.3)] transition-colors hover:bg-primary-700"
           >
             <MessageCircle className="h-4 w-4" />
             Chat WhatsApp

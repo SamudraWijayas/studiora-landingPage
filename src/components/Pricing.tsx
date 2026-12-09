@@ -101,7 +101,7 @@ export default function Pricing() {
               onClick={() => setYearly(false)}
               className={`rounded-full px-5 py-2 text-sm font-semibold transition-colors ${
                 !yearly
-                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(22,163,74,0.3)]"
+                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(1,70,79,0.3)]"
                   : "text-slate-600 hover:text-slate-900"
               }`}
               aria-pressed={!yearly}
@@ -113,7 +113,7 @@ export default function Pricing() {
               onClick={() => setYearly(true)}
               className={`flex items-center gap-1.5 rounded-full px-5 py-2 text-sm font-semibold transition-colors ${
                 yearly
-                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(22,163,74,0.3)]"
+                  ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(1,70,79,0.3)]"
                   : "text-slate-600 hover:text-slate-900"
               }`}
               aria-pressed={yearly}
@@ -121,7 +121,7 @@ export default function Pricing() {
               Tahunan
               <span
                 className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
-                  yearly ? "bg-white/20 text-white" : "bg-primary-100 text-primary-700"
+                  yearly ? "bg-accent-500 text-primary-950" : "bg-accent-100 text-accent-700"
                 }`}
               >
                 −20%
@@ -136,12 +136,12 @@ export default function Pricing() {
               <div
                 className={`relative flex h-full flex-col rounded-2xl border bg-white p-6 ${
                   tier.highlighted
-                    ? "border-primary-500 shadow-[0_16px_48px_-16px_rgba(22,163,74,0.35)] lg:-translate-y-2"
+                    ? "border-primary-500 shadow-[0_16px_48px_-16px_rgba(1,70,79,0.35)] lg:-translate-y-2"
                     : "border-slate-200"
                 }`}
               >
                 {tier.highlighted && (
-                  <span className="absolute -top-3.5 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-primary-600 px-4 py-1.5 text-xs font-bold text-white shadow-[0_4px_12px_rgba(22,163,74,0.4)]">
+                  <span className="absolute -top-3.5 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-accent-500 px-4 py-1.5 text-xs font-bold text-primary-950 shadow-[0_4px_12px_rgba(253,153,2,0.35)]">
                     <Sparkles className="h-3 w-3" /> PALING POPULER
                   </span>
                 )}
@@ -180,7 +180,7 @@ export default function Pricing() {
                 rel="noopener noreferrer"
                   className={`mt-6 block rounded-xl px-4 py-3 text-center text-sm font-bold transition-all ${
                     tier.highlighted
-                      ? "bg-primary-600 text-white shadow-[0_4px_16px_rgba(22,163,74,0.35)] hover:bg-primary-700"
+                      ? "bg-primary-600 text-white shadow-[0_4px_16px_rgba(1,70,79,0.35)] hover:bg-primary-700"
                       : tier.free
                         ? "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
                         : "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"

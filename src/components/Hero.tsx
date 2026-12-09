@@ -27,14 +27,14 @@ export default function Hero() {
         <div className="mx-auto max-w-3xl text-center">
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-primary-200 bg-primary-50 px-4 py-1.5 text-xs font-semibold text-primary-700">
-              <span aria-hidden="true">✦</span> Terintegrasi Dapodik
+              <span className="text-accent-500" aria-hidden="true">✦</span> Terintegrasi Dapodik
             </span>
           </Reveal>
 
           <Reveal delay={80}>
             <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15] lg:text-6xl">
               Satu sistem untuk seluruh{" "}
-              <span className="bg-gradient-to-r from-primary-600 to-emerald-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary-600 via-primary-500 to-accent-500 bg-clip-text text-transparent">
                 yayasan sekolah
               </span>{" "}
               Anda
@@ -56,7 +56,7 @@ export default function Hero() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 rounded-xl bg-primary-600 px-7 py-3.5 text-base font-semibold text-white shadow-[0_4px_16px_rgba(22,163,74,0.35)] transition-all hover:bg-primary-700 hover:shadow-[0_6px_24px_rgba(22,163,74,0.45)]"
+                className="group inline-flex items-center gap-2 rounded-xl bg-primary-600 px-7 py-3.5 text-base font-semibold text-white shadow-[0_4px_16px_rgba(1,70,79,0.35)] transition-all hover:bg-primary-700 hover:shadow-[0_6px_24px_rgba(1,70,79,0.45)]"
               >
                 Konsultasi Gratis via WhatsApp
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -147,7 +147,11 @@ export default function Hero() {
                     {bars.map((h, i) => (
                       <div
                         key={i}
-                        className="flex-1 rounded-t-sm bg-gradient-to-t from-primary-600 to-primary-400"
+                        className={`flex-1 rounded-t-sm bg-gradient-to-t ${
+                          i === bars.length - 1
+                            ? "from-accent-500 to-accent-400"
+                            : "from-primary-600 to-primary-400"
+                        }`}
                         style={{ height: `${h}%` }}
                         aria-hidden="true"
                       />

@@ -45,7 +45,7 @@ export default function HowItWorks() {
         <div className="relative mt-16 grid gap-10 md:grid-cols-3">
           {/* Connector line */}
           <div
-            className="absolute top-8 left-[calc(16.66%+2rem)] right-[calc(16.66%+2rem)] hidden h-px bg-gradient-to-r from-primary-200 via-primary-400 to-primary-200 md:block"
+            className="absolute top-8 left-[calc(16.66%+2rem)] right-[calc(16.66%+2rem)] hidden h-px bg-linear-to-r from-primary-200 via-accent-400 to-primary-200 md:block"
             aria-hidden="true"
           />
 
@@ -54,9 +54,9 @@ export default function HowItWorks() {
             return (
               <Reveal key={step.num} delay={i * 120} className="relative">
                 <div className="flex flex-col items-center text-center">
-                  <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-primary-200 bg-white shadow-[0_4px_16px_-4px_rgba(22,163,74,0.25)]">
+                  <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-primary-200 bg-white shadow-[0_4px_16px_-4px_rgba(1,70,79,0.25)]">
                     <Icon className="h-6 w-6 text-primary-600" strokeWidth={2} />
-                    <span className="absolute -top-2.5 -right-2.5 flex h-7 w-7 items-center justify-center rounded-full bg-primary-600 text-[11px] font-bold text-white">
+                    <span className="absolute -top-2.5 -right-2.5 flex h-7 w-7 items-center justify-center rounded-full bg-accent-500 text-[11px] font-bold text-primary-950 shadow-sm">
                       {step.num}
                     </span>
                   </span>

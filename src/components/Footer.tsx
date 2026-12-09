@@ -10,7 +10,7 @@ export function CTA() {
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-gradient-to-br from-primary-700 via-primary-800 to-primary-950 px-6 py-16 text-center sm:px-12">
           <div className="grid-pattern-dark absolute inset-0" aria-hidden="true" />
           <div
-            className="absolute -top-24 left-1/2 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-primary-400/20 blur-3xl"
+            className="absolute -top-24 left-1/2 h-64 w-xl -translate-x-1/2 rounded-full bg-primary-400/20 blur-3xl"
             aria-hidden="true"
           />
 
@@ -25,7 +25,7 @@ export function CTA() {
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
                 href="/paket"
-                className="group inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-base font-bold text-primary-800 shadow-[0_4px_16px_rgba(0,0,0,0.2)] transition-all hover:bg-primary-50"
+                className="group inline-flex items-center gap-2 rounded-xl bg-accent-500 px-7 py-3.5 text-base font-bold text-primary-950 shadow-[0_4px_16px_rgba(253,153,2,0.3)] transition-all hover:bg-accent-400"
               >
                 Lihat Paket &amp; Harga
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

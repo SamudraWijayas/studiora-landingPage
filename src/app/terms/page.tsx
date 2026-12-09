@@ -56,7 +56,7 @@ const sections = [
   {
     title: "Uji Coba, Paket, dan Pembayaran",
     body: (
-      <ul className="list-disc space-y-3 pl-5 marker:text-emerald-600">
+      <ul className="list-disc space-y-3 pl-5 marker:text-primary-600">
         <li>
           Setiap yayasan berhak atas uji coba gratis <strong>30 hari</strong>{" "}
           sebanyak satu kali.
@@ -106,7 +106,7 @@ const sections = [
         lanjut mengenai pemrosesan data pribadi diatur dalam{" "}
         <Link
           href="/privacy"
-          className="font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition hover:text-emerald-900"
+          className="font-semibold text-primary-600 underline decoration-primary-300 underline-offset-4 transition hover:text-primary-800"
         >
           Kebijakan Privasi
         </Link>
@@ -169,7 +169,7 @@ const sections = [
         Pertanyaan mengenai syarat ini dapat disampaikan ke{" "}
         <a
           href="mailto:halo@studiora.id"
-          className="font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition hover:text-emerald-900"
+          className="font-semibold text-primary-600 underline decoration-primary-300 underline-offset-4 transition hover:text-primary-800"
         >
           halo@studiora.id
         </a>
@@ -187,18 +187,18 @@ export default function TermsPage() {
       <main className="flex-1 bg-white">
         {/* Hero */}
         <section className="relative overflow-hidden border-b border-slate-200 bg-slate-50">
-          <div className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-emerald-100/70 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-40 left-1/3 h-72 w-72 rounded-full bg-emerald-50 blur-3xl" />
+          <div className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full bg-primary-100/70 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-40 left-1/3 h-72 w-72 rounded-full bg-primary-50 blur-3xl" />
 
           <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white/80 px-3 py-1.5 text-xs font-semibold text-emerald-800 shadow-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary-200 bg-white/80 px-3 py-1.5 text-xs font-semibold text-primary-700 shadow-sm">
                 <Scale className="h-3.5 w-3.5" />
                 Informasi Legal
               </div>
 
               <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl">
-                Syarat &amp; <span className="text-emerald-700">Ketentuan</span>
+                Syarat &amp; <span className="text-primary-600">Ketentuan</span>
               </h1>
 
               <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600">
@@ -209,7 +209,7 @@ export default function TermsPage() {
 
               <div className="mt-8 flex flex-wrap items-center gap-4 text-xs text-slate-500">
                 <span className="inline-flex items-center gap-2">
-                  <FileText className="h-4 w-4 text-emerald-700" />
+                  <FileText className="h-4 w-4 text-primary-600" />
                   Dokumen Ketentuan Layanan
                 </span>
                 <span className="h-1 w-1 rounded-full bg-slate-300" />
@@ -228,7 +228,7 @@ export default function TermsPage() {
                 <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_8px_30px_-18px_rgba(15,23,42,0.18)]">
                   <div className="border-b border-slate-100 px-5 py-5">
                     <div className="flex items-center gap-2.5">
-                      <div className="h-5 w-1 rounded-full bg-emerald-600" />
+                      <div className="h-5 w-1 rounded-full bg-primary-600" />
                       <p className="text-sm font-bold tracking-tight text-slate-900">
                         Daftar Isi
                       </p>
@@ -243,31 +243,31 @@ export default function TermsPage() {
                       <a
                         key={section.title}
                         href={`#pasal-${index + 1}`}
-                        className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-all duration-200 hover:bg-emerald-50/80"
+                        className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-all duration-200 hover:bg-primary-50/80"
                       >
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-[11px] font-semibold tabular-nums text-slate-400 transition-colors group-hover:bg-emerald-100 group-hover:text-emerald-700">
+                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-[11px] font-semibold tabular-nums text-slate-400 transition-colors group-hover:bg-primary-100 group-hover:text-primary-600">
                           {String(index + 1).padStart(2, "0")}
                         </span>
 
-                        <span className="min-w-0 flex-1 text-[13px] font-medium leading-5 text-slate-600 transition-colors group-hover:text-emerald-800">
+                        <span className="min-w-0 flex-1 text-[13px] font-medium leading-5 text-slate-600 transition-colors group-hover:text-primary-700">
                           {section.title}
                         </span>
 
-                        <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition-all group-hover:translate-x-0.5 group-hover:text-emerald-600" />
+                        <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition-all group-hover:translate-x-0.5 group-hover:text-primary-600" />
                       </a>
                     ))}
                   </nav>
 
-                  <div className="mx-4 mb-4 rounded-xl bg-emerald-50/70 p-4">
+                  <div className="mx-4 mb-4 rounded-xl bg-primary-50/70 p-4">
                     <div className="flex items-center gap-2">
                       <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white shadow-sm">
-                        <ShieldCheck className="h-4 w-4 text-emerald-700" />
+                        <ShieldCheck className="h-4 w-4 text-primary-600" />
                       </div>
-                      <span className="text-xs font-semibold text-emerald-900">
+                      <span className="text-xs font-semibold text-primary-800">
                         Ketentuan Layanan
                       </span>
                     </div>
-                    <p className="mt-2.5 text-[11px] leading-[1.7] text-emerald-900/65">
+                    <p className="mt-2.5 text-[11px] leading-[1.7] text-primary-800/65">
                       Panduan penggunaan Studiora bagi seluruh pengguna
                       platform.
                     </p>
@@ -279,14 +279,14 @@ export default function TermsPage() {
             {/* Article */}
             <article className="min-w-0">
               <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-9 lg:p-10">
-                <div className="mb-9 rounded-xl border border-emerald-100 bg-emerald-50/60 p-5">
+                <div className="mb-9 rounded-xl border border-primary-100 bg-primary-50/60 p-5">
                   <div className="flex gap-3">
-                    <Scale className="mt-0.5 h-5 w-5 shrink-0 text-emerald-700" />
+                    <Scale className="mt-0.5 h-5 w-5 shrink-0 text-primary-600" />
                     <div>
-                      <h2 className="text-sm font-bold text-emerald-950">
+                      <h2 className="text-sm font-bold text-primary-900">
                         Selamat datang di Studiora
                       </h2>
-                      <p className="mt-1.5 text-sm leading-6 text-emerald-900/75">
+                      <p className="mt-1.5 text-sm leading-6 text-primary-800/75">
                         Syarat &amp; Ketentuan ini berlaku untuk seluruh
                         pengguna platform Studiora. Dengan menggunakan layanan
                         kami, Anda dianggap telah membaca dan menyetujui
@@ -304,7 +304,7 @@ export default function TermsPage() {
                       className="scroll-mt-28 border-b border-slate-100 py-7 first:pt-0 last:border-b-0 last:pb-0"
                     >
                       <div className="flex items-start gap-4">
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-xs font-bold tabular-nums text-emerald-700">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-xs font-bold tabular-nums text-primary-600">
                           {String(index + 1).padStart(2, "0")}
                         </span>
 
@@ -326,7 +326,7 @@ export default function TermsPage() {
               <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
                 <div className="flex items-start gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-                    <Mail className="h-5 w-5 text-emerald-700" />
+                    <Mail className="h-5 w-5 text-primary-600" />
                   </div>
                   <div>
                     <h3 className="text-sm font-bold text-slate-900">
@@ -341,7 +341,7 @@ export default function TermsPage() {
 
                 <a
                   href="mailto:halo@studiora.id"
-                  className="inline-flex shrink-0 items-center justify-center rounded-xl bg-emerald-700 px-5 py-3 text-xs font-semibold text-white transition hover:bg-emerald-800"
+                  className="inline-flex shrink-0 items-center justify-center rounded-xl bg-primary-600 px-5 py-3 text-xs font-semibold text-white transition hover:bg-primary-700"
                 >
                   Hubungi Kami
                   <ChevronRight className="ml-2 h-4 w-4" />

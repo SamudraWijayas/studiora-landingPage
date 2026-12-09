@@ -68,7 +68,7 @@ export default function TentangPage() {
       <main className="flex-1 overflow-hidden bg-white">
         {/* Hero */}
         <section className="relative border-b border-slate-100 bg-slate-50/70">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.08),transparent_50%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(1,70,79,0.08),transparent_50%)]" />
 
           <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:py-32">
             <Reveal>
@@ -212,13 +212,13 @@ export default function TentangPage() {
         <section className="py-20 sm:py-28">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <Reveal>
-              <div className="relative overflow-hidden rounded-3xl bg-[#092E24] px-7 py-14 sm:px-12 sm:py-16 lg:px-16">
+              <div className="relative overflow-hidden rounded-3xl bg-[#012e34] px-7 py-14 sm:px-12 sm:py-16 lg:px-16">
                 {/* Background decoration */}
-                <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-emerald-500/20 blur-3xl" />
-                <div className="absolute -bottom-40 left-1/3 h-80 w-80 rounded-full bg-green-400/10 blur-3xl" />
+                <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-primary-500/20 blur-3xl" />
+                <div className="absolute -bottom-40 left-1/3 h-80 w-80 rounded-full bg-accent-500/15 blur-3xl" />
 
                 <div className="relative max-w-3xl">
-                  <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-emerald-300">
+                  <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-accent-400">
                     <Target className="h-4 w-4" />
                     Misi Kami
                   </div>
@@ -228,7 +228,7 @@ export default function TentangPage() {
                     baik.
                   </h2>
 
-                  <p className="mt-7 max-w-2xl text-base leading-8 text-emerald-50/75 sm:text-lg">
+                  <p className="mt-7 max-w-2xl text-base leading-8 text-primary-50/75 sm:text-lg">
                     Memberdayakan yayasan dan institusi pendidikan di Indonesia
                     melalui teknologi yang mudah digunakan, terintegrasi, dan
                     dapat diandalkan. Agar pengurus dapat mengelola lebih baik,
@@ -236,8 +236,8 @@ export default function TentangPage() {
                     informasi yang dibutuhkan.
                   </p>
 
-                  <div className="mt-9 flex items-center gap-3 text-sm font-semibold text-emerald-300">
-                    <span className="h-px w-9 bg-emerald-400" />
+                  <div className="mt-9 flex items-center gap-3 text-sm font-semibold text-accent-400">
+                    <span className="h-px w-9 bg-accent-400" />
                     Berfokus pada mutu pendidikan
                   </div>
                 </div>

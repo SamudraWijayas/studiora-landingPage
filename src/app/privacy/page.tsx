@@ -19,7 +19,7 @@ const sections = [
   {
     title: "Data yang Kami Kumpulkan",
     body: (
-      <ul className="list-disc space-y-3 pl-5 marker:text-emerald-600">
+      <ul className="list-disc space-y-3 pl-5 marker:text-primary-600">
         <li>
           <strong className="text-slate-800">Data akun</strong> — nama, email,
           nomor telepon, dan peran pengurus yayasan.
@@ -156,7 +156,7 @@ const sections = [
         Pertanyaan, permintaan data, atau keluhan privasi dapat disampaikan ke{" "}
         <a
           href="mailto:halo@studiora.id"
-          className="font-semibold text-emerald-700 underline decoration-emerald-200 underline-offset-4 transition-colors hover:text-emerald-900"
+          className="font-semibold text-primary-600 underline decoration-primary-200 underline-offset-4 transition-colors hover:text-primary-800"
         >
           halo@studiora.id
         </a>{" "}
@@ -179,7 +179,7 @@ export default function PrivacyPage() {
 
           <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-white px-3.5 py-1.5 text-xs font-semibold text-emerald-800 shadow-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary-100 bg-white px-3.5 py-1.5 text-xs font-semibold text-primary-700 shadow-sm">
                 <LockKeyhole className="h-3.5 w-3.5" />
                 LEGAL & PRIVASI
               </div>
@@ -195,7 +195,7 @@ export default function PrivacyPage() {
 
               <div className="mt-7 flex flex-wrap items-center gap-4 text-sm text-slate-500">
                 <span className="inline-flex items-center gap-2">
-                  <FileText className="h-4 w-4 text-emerald-700" />
+                  <FileText className="h-4 w-4 text-primary-600" />
                   Dokumen Kebijakan
                 </span>
                 <span className="h-1 w-1 rounded-full bg-slate-300" />
@@ -209,7 +209,7 @@ export default function PrivacyPage() {
         <section className="border-b border-slate-100 bg-white">
           <div className="mx-auto max-w-7xl px-5 py-7 sm:px-8">
             <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-600">
                 <ShieldCheck className="h-5 w-5" />
               </div>
 
@@ -239,7 +239,7 @@ export default function PrivacyPage() {
                 <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_8px_30px_-18px_rgba(15,23,42,0.18)]">
                   <div className="border-b border-slate-100 px-5 py-5">
                     <div className="flex items-center gap-2.5">
-                      <div className="h-5 w-1 rounded-full bg-emerald-600" />
+                      <div className="h-5 w-1 rounded-full bg-primary-600" />
                       <p className="text-sm font-bold tracking-tight text-slate-900">
                         Daftar Isi
                       </p>
@@ -254,32 +254,32 @@ export default function PrivacyPage() {
                       <a
                         key={section.title}
                         href={`#pasal-${index + 1}`}
-                        className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-all duration-200 hover:bg-emerald-50/80"
+                        className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-all duration-200 hover:bg-primary-50/80"
                       >
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-[11px] font-semibold tabular-nums text-slate-400 transition-colors group-hover:bg-emerald-100 group-hover:text-emerald-700">
+                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-[11px] font-semibold tabular-nums text-slate-400 transition-colors group-hover:bg-primary-100 group-hover:text-primary-600">
                           {String(index + 1).padStart(2, "0")}
                         </span>
 
-                        <span className="min-w-0 flex-1 text-[13px] font-medium leading-5 text-slate-600 transition-colors group-hover:text-emerald-800">
+                        <span className="min-w-0 flex-1 text-[13px] font-medium leading-5 text-slate-600 transition-colors group-hover:text-primary-700">
                           {section.title}
                         </span>
 
-                        <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition-all group-hover:translate-x-0.5 group-hover:text-emerald-600" />
+                        <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition-all group-hover:translate-x-0.5 group-hover:text-primary-600" />
                       </a>
                     ))}
                   </nav>
 
-                  <div className="mx-4 mb-4 rounded-xl bg-emerald-50/70 p-4">
+                  <div className="mx-4 mb-4 rounded-xl bg-primary-50/70 p-4">
                     <div className="flex items-center gap-2">
                       <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white shadow-sm">
-                        <ShieldCheck className="h-4 w-4 text-emerald-700" />
+                        <ShieldCheck className="h-4 w-4 text-primary-600" />
                       </div>
-                      <span className="text-xs font-semibold text-emerald-900">
+                      <span className="text-xs font-semibold text-primary-800">
                         Komitmen Privasi
                       </span>
                     </div>
 
-                    <p className="mt-2.5 text-[11px] leading-[1.7] text-emerald-900/65">
+                    <p className="mt-2.5 text-[11px] leading-[1.7] text-primary-800/65">
                       Pelindungan data pribadi mengacu pada UU No. 27 Tahun
                       2022.
                     </p>
@@ -292,7 +292,7 @@ export default function PrivacyPage() {
             <article className="min-w-0">
               <div className="rounded-2xl border border-slate-200 bg-white px-6 py-8 shadow-sm sm:px-9 sm:py-10">
                 <div className="border-b border-slate-100 pb-7">
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-700">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary-600">
                     Ketentuan Privasi
                   </p>
 
@@ -320,7 +320,7 @@ export default function PrivacyPage() {
                       className="scroll-mt-28 py-7 first:pt-8 last:pb-0"
                     >
                       <div className="flex items-start gap-4">
-                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-xs font-bold text-emerald-800">
+                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary-50 text-xs font-bold text-primary-700">
                           {String(index + 1).padStart(2, "0")}
                         </span>
 
@@ -349,7 +349,7 @@ export default function PrivacyPage() {
 
                     <a
                       href="mailto:halo@studiora.id"
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 transition-colors hover:text-emerald-900"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-800"
                     >
                       Hubungi Kami
                       <ArrowUpRight className="h-4 w-4" />
@@ -361,7 +361,7 @@ export default function PrivacyPage() {
               {/* Bottom information */}
               <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start gap-3">
-                  <LockKeyhole className="mt-0.5 h-5 w-5 shrink-0 text-emerald-700" />
+                  <LockKeyhole className="mt-0.5 h-5 w-5 shrink-0 text-primary-600" />
 
                   <div>
                     <h3 className="text-sm font-bold text-slate-900">
@@ -375,7 +375,7 @@ export default function PrivacyPage() {
 
                     <a
                       href="mailto:halo@studiora.id"
-                      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:text-emerald-900"
+                      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 hover:text-primary-800"
                     >
                       halo@studiora.id
                       <ArrowUpRight className="h-3.5 w-3.5" />
