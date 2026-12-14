@@ -1,43 +1,95 @@
-import { ArrowRight } from "lucide-react";
+import { Award, Check, ChevronRight, Sparkles } from "lucide-react";
 import Logo from "./Logo";
 import Reveal from "./Reveal";
 import { WHATSAPP_URL, EMAIL } from "@/lib/site";
 
+const eliminatedCosts = [
+  "Biaya Pembuatan Aplikasi",
+  "Biaya Hosting Tahunan",
+  "Biaya Domain Tahunan",
+  "Biaya Maintenance",
+  "Biaya Rekrut Tim IT",
+  "Biaya Pengembangan Fitur Baru",
+];
+
 export function CTA() {
   return (
-    <section id="cta" className="bg-white px-4 pb-24 sm:px-6">
+    <section id="cta" className="bg-white px-4 py-16 sm:px-6 lg:py-20">
       <Reveal>
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-linear-to-br from-primary-700 via-primary-800 to-primary-950 px-6 py-16 text-center sm:px-12">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-linear-to-br from-[#01464f] via-[#025964] to-[#0a4a55] px-6 py-12 shadow-xl sm:px-12 sm:py-14">
           <div className="grid-pattern-dark absolute inset-0" aria-hidden="true" />
           <div
-            className="absolute -top-24 left-1/2 h-64 w-xl -translate-x-1/2 rounded-full bg-primary-400/20 blur-3xl"
+            className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-amber-400/20 blur-3xl"
             aria-hidden="true"
           />
 
-          <div className="relative">
-            <h2 className="mx-auto max-w-2xl text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-              Siap modernisasi yayasan sekolah Anda?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-primary-100 sm:text-lg">
-              Coba gratis 30 hari — tanpa kartu kredit, tanpa komitmen. Tim kami
-              bantu setup dari nol.
-            </p>
-            <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a
-                href="/paket"
-                className="group inline-flex items-center gap-2 rounded-xl bg-accent-500 px-7 py-3.5 text-base font-bold text-primary-950 shadow-[0_4px_16px_rgba(253,153,2,0.3)] transition-all hover:bg-accent-400"
-              >
-                Lihat Paket &amp; Harga
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </a>
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white/10"
-              >
-                Chat Tim Kami
-              </a>
+          <div className="relative grid items-center gap-10 lg:grid-cols-12">
+            {/* LEFT */}
+            <div className="text-left lg:col-span-6">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-semibold text-amber-300">
+                <Sparkles className="h-3.5 w-3.5" />
+                Mulai Sekarang
+              </span>
+
+              <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                Mulai Digitalisasi Sekolah Anda Hari Ini!
+              </h2>
+
+              <p className="mt-4 max-w-lg text-base leading-relaxed text-primary-100">
+                Dengan Studiora, Anda tidak perlu lagi memikirkan semuanya —
+                semua sudah kami tangani.
+              </p>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <a
+                  href="/paket"
+                  className="group inline-flex items-center gap-2 rounded-xl bg-amber-500 px-6 py-3 text-sm font-bold text-slate-950 shadow-md transition hover:bg-amber-400"
+                >
+                  Daftar Sekarang
+                  <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </a>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/15"
+                >
+                  Konsultasi Gratis
+                </a>
+              </div>
+            </div>
+
+            {/* RIGHT */}
+            <div className="lg:col-span-6">
+              <div className="rounded-2xl border border-white/15 bg-white/10 p-6 text-left backdrop-blur-sm">
+                <p className="text-xs font-medium text-primary-100 sm:text-sm">
+                  Menggunakan Studiora menghilangkan kebutuhan:
+                </p>
+
+                <ul className="mt-4 space-y-2.5">
+                  {eliminatedCosts.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-center gap-3 text-sm font-medium text-white"
+                    >
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500 text-slate-950">
+                        <Check className="h-3 w-3 stroke-[3]" />
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-5 flex items-center gap-2.5 border-t border-white/15 pt-4 text-xs text-primary-100 sm:text-sm">
+                  <Award className="h-4 w-4 shrink-0 text-amber-400" />
+                  <p>
+                    <strong className="font-semibold text-white">
+                      Semua sudah kami tangani
+                    </strong>{" "}
+                    — Anda fokus mendidik.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

@@ -142,15 +142,18 @@ export default function Features({
     <section id="fitur" className="scroll-mt-20 bg-slate-50/60 py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
-            Fitur
-          </p>
-          <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-            Semua yang dibutuhkan sekolah modern
+          <span className="inline-block rounded-full bg-primary-50 px-4 py-1 text-xs font-semibold text-primary-700">
+            Fitur Utama
+          </span>
+          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            Semua yang dibutuhkan sekolah{" "}
+            <span className="bg-linear-to-r from-[#025964] via-[#136f7d] to-amber-500 bg-clip-text text-transparent">
+              dalam satu aplikasi
+            </span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-slate-600">
-            Dari bangku kelas hingga kantin dan kantor yayasan — satu sistem,
-            satu data.
+          <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+            Dirancang khusus untuk kebutuhan sekolah Indonesia. Mudah dipakai,
+            kuat untuk diandalkan.
           </p>
         </Reveal>
 
