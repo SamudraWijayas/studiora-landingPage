@@ -139,19 +139,19 @@ export default function Features({
   const visibleFeatures = limit ? features.slice(0, limit) : features;
 
   return (
-    <section id="fitur" className="scroll-mt-20 bg-slate-50/60 py-24">
+    <section id="fitur" className="scroll-mt-20 bg-slate-50/60 py-24 dark:bg-slate-900/50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full bg-primary-50 px-4 py-1 text-xs font-semibold text-primary-700">
+          <span className="inline-block rounded-full bg-primary-50 px-4 py-1 text-xs font-semibold text-primary-700 dark:bg-primary-950/80 dark:text-primary-300">
             Fitur Utama
           </span>
-          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
             Semua yang dibutuhkan sekolah{" "}
-            <span className="bg-linear-to-r from-[#025964] via-[#136f7d] to-amber-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#025964] via-[#136f7d] to-amber-500 bg-clip-text text-transparent dark:from-primary-400 dark:via-primary-300 dark:to-amber-400">
               dalam satu aplikasi
             </span>
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+          <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
             Dirancang khusus untuk kebutuhan sekolah Indonesia. Mudah dipakai,
             kuat untuk diandalkan.
           </p>
@@ -160,16 +160,16 @@ export default function Features({
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {visibleFeatures.map((feature, i) => (
             <Reveal key={feature.title} delay={(i % 3) * 80}>
-              <div className="group h-full rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-[0_16px_40px_-16px_rgba(1,70,79,0.2)]">
+              <div className="group h-full rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-[0_16px_40px_-16px_rgba(1,70,79,0.2)] dark:border-slate-800 dark:bg-slate-900 dark:hover:border-primary-700">
                 <span
                   className={`inline-flex h-11 w-11 items-center justify-center rounded-xl text-white shadow-xs ${feature.iconBg}`}
                 >
                   <feature.icon className="h-5 w-5" />
                 </span>
-                <h3 className="mt-4 text-base font-bold text-slate-900">
+                <h3 className="mt-4 text-base font-bold text-slate-900 dark:text-white">
                   {feature.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                   {feature.description}
                 </p>
               </div>

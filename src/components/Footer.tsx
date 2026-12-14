@@ -14,7 +14,7 @@ const eliminatedCosts = [
 
 export function CTA() {
   return (
-    <section id="cta" className="bg-white px-4 py-16 sm:px-6 lg:py-20">
+    <section id="cta" className="bg-white px-4 py-16 dark:bg-slate-950 sm:px-6 lg:py-20">
       <Reveal>
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-linear-to-br from-[#01464f] via-[#025964] to-[#0a4a55] px-6 py-12 shadow-xl sm:px-12 sm:py-14">
           <div className="grid-pattern-dark absolute inset-0" aria-hidden="true" />

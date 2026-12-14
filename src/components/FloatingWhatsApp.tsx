@@ -10,12 +10,12 @@ export default function FloatingWhatsApp() {
   return (
     <div className="group fixed right-4 bottom-4 z-50 flex items-center gap-3 sm:right-6 sm:bottom-6">
       {!dismissed && (
-        <div className="flex items-center gap-2 rounded-full border border-slate-100 bg-white py-2 pr-2.5 pl-3.5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.14)] transition-all duration-200 md:pointer-events-none md:translate-x-2 md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:translate-x-0 md:group-hover:opacity-100">
+        <div className="flex items-center gap-2 rounded-full border border-slate-100 bg-white py-2 pr-2.5 pl-3.5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.14)] transition-all duration-200 dark:border-slate-700 dark:bg-slate-900 md:pointer-events-none md:translate-x-2 md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:translate-x-0 md:group-hover:opacity-100">
           <a
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm font-semibold whitespace-nowrap text-slate-800 transition-colors hover:text-[#025964]"
+            className="flex items-center gap-2 text-sm font-semibold whitespace-nowrap text-slate-800 transition-colors hover:text-[#025964] dark:text-slate-100 dark:hover:text-primary-300"
           >
             <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
             <span>Konsultasi Gratis</span>
@@ -24,7 +24,7 @@ export default function FloatingWhatsApp() {
             type="button"
             onClick={() => setDismissed(true)}
             aria-label="Tutup teks Konsultasi Gratis"
-            className="flex h-5 w-5 items-center justify-center rounded-full text-slate-400 transition hover:bg-slate-100 hover:text-slate-600 cursor-pointer"
+            className="flex h-5 w-5 items-center justify-center rounded-full text-slate-400 transition hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800 dark:hover:text-slate-200 cursor-pointer"
           >
             <X className="h-3.5 w-3.5" />
           </button>

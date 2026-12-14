@@ -88,27 +88,27 @@ export default function Pricing() {
   const [yearly, setYearly] = useState(false);
 
   return (
-    <section id="harga" className="scroll-mt-20 bg-slate-50 py-24">
+    <section id="harga" className="scroll-mt-20 bg-slate-50 py-24 dark:bg-slate-900/50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
+          <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600 dark:text-primary-400">
             Harga
           </p>
-          <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
             Harga jujur, tanpa biaya tersembunyi
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-slate-600">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Mulai gratis 30 hari tanpa kartu kredit. Upgrade kapan saja saat
             yayasan siap bertumbuh.
           </p>
 
-          <div className="mt-8 inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white p-1">
+          <div className="mt-8 inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white p-1 dark:border-slate-700 dark:bg-slate-900">
             <button
               type="button"
               onClick={() => setYearly(false)}
               className={`rounded-full px-5 py-2 text-sm font-semibold transition-colors ${!yearly
                 ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(1,70,79,0.3)]"
-                : "text-slate-600 hover:text-slate-900"
+                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                 }`}
               aria-pressed={!yearly}
             >
@@ -119,13 +119,13 @@ export default function Pricing() {
               onClick={() => setYearly(true)}
               className={`flex items-center gap-1.5 rounded-full px-5 py-2 text-sm font-semibold transition-colors ${yearly
                 ? "bg-primary-600 text-white shadow-[0_2px_8px_rgba(1,70,79,0.3)]"
-                : "text-slate-600 hover:text-slate-900"
+                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                 }`}
               aria-pressed={yearly}
             >
               Tahunan
               <span
-                className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${yearly ? "bg-accent-500 text-primary-950" : "bg-accent-100 text-accent-700"
+                className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${yearly ? "bg-accent-500 text-primary-950" : "bg-accent-100 text-accent-700 dark:bg-accent-950/70 dark:text-accent-300"
                   }`}
               >
                 −20%
@@ -138,9 +138,9 @@ export default function Pricing() {
           {tiers.map((tier, i) => (
             <Reveal key={tier.name} delay={i * 80}>
               <div
-                className={`relative flex h-full flex-col rounded-2xl border bg-white p-6 ${tier.highlighted
+                className={`relative flex h-full flex-col rounded-2xl border bg-white p-6 dark:bg-slate-900 ${tier.highlighted
                   ? "border-primary-500 shadow-[0_16px_48px_-16px_rgba(1,70,79,0.35)] lg:-translate-y-2"
-                  : "border-slate-200"
+                  : "border-slate-200 dark:border-slate-800"
                   }`}
               >
                 {tier.highlighted && (
@@ -149,29 +149,29 @@ export default function Pricing() {
                   </span>
                 )}
 
-                <h3 className="text-lg font-bold text-slate-900">{tier.name}</h3>
-                <p className="mt-1 min-h-10 text-sm text-slate-500">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">{tier.name}</h3>
+                <p className="mt-1 min-h-10 text-sm text-slate-500 dark:text-slate-400">
                   {tier.tagline}
                 </p>
 
                 <div className="mt-4">
-                  <span className="text-3xl font-extrabold tracking-tight text-slate-900">
+                  <span className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
                     {tier.free ? tier.monthly : yearly ? tier.yearly : tier.monthly}
                   </span>
                   {!tier.free && (
-                    <span className="text-sm font-medium text-slate-500">
+                    <span className="text-sm font-medium text-slate-500 dark:text-slate-400">
                       {yearly ? tier.yearlyNote : "/bulan"}
                     </span>
                   )}
                 </div>
-                <p className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600">
+                <p className="mt-2 rounded-lg bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
                   {tier.duration}
                 </p>
 
                 <ul className="mt-5 flex-1 space-y-2.5">
                   {tier.features.map((feature) => (
-                    <li key={feature} className="flex items-start gap-2.5 text-sm text-slate-600">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary-600" />
+                    <li key={feature} className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary-600 dark:text-primary-400" />
                       {feature}
                     </li>
                   ))}
@@ -183,9 +183,7 @@ export default function Pricing() {
                   rel="noopener noreferrer"
                   className={`mt-6 block rounded-xl px-4 py-3 text-center text-sm font-bold transition-all ${tier.highlighted
                     ? "bg-primary-600 text-white shadow-[0_4px_16px_rgba(1,70,79,0.35)] hover:bg-primary-700"
-                    : tier.free
-                      ? "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
-                      : "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
+                    : "border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:border-slate-600 dark:hover:bg-slate-800"
                     }`}
                 >
                   {tier.cta}
@@ -195,12 +193,12 @@ export default function Pricing() {
           ))}
         </div>
 
-        <Reveal className="mt-10 text-center text-sm text-slate-500">
+        <Reveal className="mt-10 text-center text-sm text-slate-500 dark:text-slate-400">
           Semua paket sudah termasuk portal orang tua, laporan Excel, dan
           integrasi Dapodik. Harga belum termasuk PPN.
           <a href={WHATSAPP_URL}
             target="_blank"
-            rel="noopener noreferrer" className="ml-1 font-semibold text-primary-600 hover:underline">
+            rel="noopener noreferrer" className="ml-1 font-semibold text-primary-600 hover:underline dark:text-primary-400">
             Hubungi tim kami
           </a>{" "}
           untuk kapasitas di atas 5.000 siswa.

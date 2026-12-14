@@ -36,47 +36,47 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="scroll-mt-20 bg-white py-24">
+    <section id="faq" className="scroll-mt-20 bg-white py-24 dark:bg-slate-950">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
           <Reveal>
-            <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600">
+            <p className="text-xs font-bold uppercase tracking-[0.15em] text-primary-600 dark:text-primary-400">
               FAQ
             </p>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
               Pertanyaan yang sering diajukan
             </h2>
-            <p className="mt-4 leading-relaxed text-slate-600">
+            <p className="mt-4 leading-relaxed text-slate-600 dark:text-slate-300">
               Belum menemukan jawabannya? Tim kami siap membantu.
             </p>
             <a
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block text-sm font-bold text-primary-600 hover:underline"
+              className="mt-4 inline-block text-sm font-bold text-primary-600 hover:underline dark:text-primary-400"
             >
               Hubungi kami →
             </a>
           </Reveal>
 
           <Reveal delay={100}>
-            <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+            <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
               {faqs.map((faq, i) => {
                 const open = openIndex === i;
                 return (
                   <div key={faq.q}>
                     <button
                       type="button"
-                      className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-slate-50"
+                      className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-slate-50 dark:hover:bg-slate-800/60"
                       aria-expanded={open}
                       onClick={() => setOpenIndex(open ? null : i)}
                     >
-                      <span className="text-sm font-bold text-slate-900 sm:text-base">
+                      <span className="text-sm font-bold text-slate-900 dark:text-white sm:text-base">
                         {faq.q}
                       </span>
                       <ChevronDown
                         className={`h-5 w-5 shrink-0 text-slate-400 transition-transform duration-300 ${
-                          open ? "rotate-180 text-primary-600" : ""
+                          open ? "rotate-180 text-primary-600 dark:text-primary-400" : ""
                         }`}
                       />
                     </button>
@@ -86,7 +86,7 @@ export default function FAQ() {
                       }`}
                     >
                       <div className="overflow-hidden">
-                        <p className="px-6 pb-5 text-sm leading-relaxed text-slate-600">
+                        <p className="px-6 pb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                           {faq.a}
                         </p>
                       </div>
