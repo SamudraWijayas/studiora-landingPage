@@ -1,16 +1,20 @@
+import Link from "next/link";
 import {
   QrCode,
   Receipt,
   ClipboardCheck,
-  Store,
   GraduationCap,
   Smartphone,
   CalendarDays,
-  ListChecks,
   BookOpen,
   RefreshCw,
   Building2,
   BarChart3,
+  Monitor,
+  ShieldAlert,
+  Megaphone,
+  ArrowRight,
+  UserPlus,
   type LucideIcon,
 } from "lucide-react";
 import Reveal from "./Reveal";
@@ -24,79 +28,101 @@ type Feature = {
 const features: Feature[] = [
   {
     icon: QrCode,
-    title: "Sistem Absensi QR & RFID",
+    title: "Absensi QR, RFID & Radius GPS",
     description:
-      "Absensi harian lewat QR code, kartu RFID, atau perangkat absensi yang selalu terhubung — data hadir terekam real-time.",
+      "Absensi siswa & guru lewat QR code, mesin RFID, atau aplikasi web dengan validasi radius lokasi sekolah secara real-time.",
   },
   {
-    icon: Receipt,
-    title: "Penagihan SPP & Pembayaran",
+    icon: Monitor,
+    title: "Monitoring KBM & TV Koridor",
     description:
-      "Buat tagihan SPP per siswa, terima pembayaran manual atau online lewat payment gateway, dan pantau tunggakan otomatis.",
+      "Pantau kelas dan guru yang sedang aktif mengajar secara realtime di dashboard serta bagikan ke layar TV koridor sekolah.",
   },
   {
     icon: ClipboardCheck,
-    title: "Ujian Online (CBT)",
+    title: "Ujian Online (CBT) & Cetak Soal",
     description:
-      "Susun bank soal, acak soal & pilihan jawaban, kerjakan ujian di perangkat siswa, lalu nilai otomatis — lengkap dengan analisis butir.",
-  },
-  {
-    icon: Store,
-    title: "Kantin & Wallet Siswa",
-    description:
-      "Kantin cashless: siswa beli pakai saldo wallet, dana masuk ke wallet merchant, dan merchant bisa menarik dana (payout) kapan saja.",
+      "Susun bank soal dengan AI Chat berbasis TP/RPP atau manual, acak soal CBT, dan ekspor naskah .docx siap cetak.",
   },
   {
     icon: GraduationCap,
-    title: "Rapor Akademik Digital",
+    title: "Rapor Akademik Digital (A4 & F4)",
     description:
-      "Rapor per semester dengan nilai, deskripsi, dan ekstrakurikuler — siap cetak PDF dan terhubung ke laporan akademik yayasan.",
+      "Rapor semester Kurikulum Merdeka, capaian kompetensi, kokurikuler, dan ekstrakurikuler — siap cetak PDF ukuran A4 maupun F4.",
+  },
+  {
+    icon: Receipt,
+    title: "SPP, Payment Gateway & Kantin Cashless",
+    description:
+      "Buat tagihan SPP otomatis, terima pembayaran online Midtrans, kelola wallet siswa & merchant kantin hingga penarikan saldo.",
   },
   {
     icon: Smartphone,
-    title: "Portal Orang Tua",
+    title: "Portal Orang Tua & Merchant",
     description:
-      "Orang tua pantau nilai, absensi, jadwal, dan tagihan SPP dari HP — lengkap dengan notifikasi saat ada info penting dari sekolah.",
-  },
-  {
-    icon: CalendarDays,
-    title: "Jadwal & Acara Sekolah",
-    description:
-      "Kelola jadwal pelajaran per rombel serta kalender acara sekolah — libur, ujian, dan agenda yayasan terjadwal rapi.",
-  },
-  {
-    icon: ListChecks,
-    title: "Sistem Tugas",
-    description:
-      "Guru memberi tugas, siswa mengumpulkan, dan penilaian terekam langsung ke nilai rapor — tanpa file berserakan di grup chat.",
+      "Wali murid pantau nilai, absensi, pengumuman, dan tagihan SPP; merchant kantin kelola transaksi serta riwayat pencairan dana.",
   },
   {
     icon: BookOpen,
-    title: "Jurnal & Perangkat Ajar",
+    title: "Jurnal Mengajar & Perangkat Ajar",
     description:
-      "Jurnal mengajar harian, modul ajar, dan rencana semester — aktivitas mengajar terdokumentasi rapi untuk akreditasi.",
+      "Penyusunan CP, TP, RPP/Modul Ajar berbantuan AI, serta jurnal mengajar harian manual/otomatis lengkap cetak PDF.",
+  },
+  {
+    icon: BarChart3,
+    title: "Laporan Harian, Bulanan & Pelajaran",
+    description:
+      "Perhitungan otomatis persentase kehadiran siswa, guru, dan tendik serta ekspor laporan harian dan per mata pelajaran ke Excel & PDF.",
+  },
+  {
+    icon: UserPlus,
+    title: "SPMB (Penerimaan Murid Baru)",
+    description:
+      "Tautan pendaftaran khusus per sekolah, verifikasi berkas, input nilai seleksi, cek pengumuman kelulusan, hingga masuk ke daftar siswa.",
+  },
+  {
+    icon: ShieldAlert,
+    title: "Kedisiplinan Siswa & Verifikasi BK",
+    description:
+      "Input jenis pelanggaran & poin prestasi siswa; laporan dari guru diteruskan ke Guru BK untuk diverifikasi sebelum poin diproses.",
+  },
+  {
+    icon: Megaphone,
+    title: "Pengumuman Sekolah & Info Pembaruan",
+    description:
+      "Publikasikan pengumuman internal langsung ke dashboard Guru dan Portal Wali Murid, serta pantau notifikasi pembaruan sistem pusat.",
+  },
+  {
+    icon: CalendarDays,
+    title: "Jadwal, Tugas & Kalender Akademik",
+    description:
+      "Kelola jadwal pelajaran per rombel, penugasan siswa, kelompok kokurikuler, ekstrakurikuler, dan agenda kalender sekolah.",
   },
   {
     icon: RefreshCw,
     title: "Integrasi Dapodik",
     description:
-      "Tarik data siswa, rombel, dan peserta didik dari Dapodik dengan API key — tanpa input data dua kali.",
+      "Sinkronisasi data siswa, rombel, dan peserta didik dari Dapodik menggunakan API key tanpa input data berulang.",
   },
   {
     icon: Building2,
-    title: "Multi Unit & Multi Peran",
+    title: "Multi Unit, Lintas Yayasan & Analitik",
     description:
-      "Satu yayasan mengelola SD, SMP, SMA, hingga kampus dengan hak akses terpisah: admin, guru, bendahara, hingga kepala sekolah.",
-  },
-  {
-    icon: BarChart3,
-    title: "Laporan & Analitik",
-    description:
-      "Dashboard kehadiran, tren pembayaran SPP, dan laporan siswa — ekspor ke Excel kapan pun dibutuhkan pengurus yayasan.",
+      "Kelola banyak jenjang sekolah, dukung 1 akun guru lintas sekolah/yayasan dengan switcher cepat, RBAC granular, dan analitik operasional.",
   },
 ];
 
-export default function Features() {
+interface FeaturesProps {
+  limit?: number;
+  showViewAllButton?: boolean;
+}
+
+export default function Features({
+  limit,
+  showViewAllButton = false,
+}: FeaturesProps) {
+  const visibleFeatures = limit ? features.slice(0, limit) : features;
+
   return (
     <section id="fitur" className="scroll-mt-20 bg-white py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -114,7 +140,7 @@ export default function Features() {
         </Reveal>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((feature, i) => (
+          {visibleFeatures.map((feature, i) => (
             <Reveal key={feature.title} delay={(i % 3) * 80}>
               <div className="group h-full rounded-2xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary-300 hover:shadow-[0_16px_40px_-16px_rgba(1,70,79,0.25)]">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary-50 text-primary-600 transition-colors group-hover:bg-primary-600 group-hover:text-white">
@@ -130,6 +156,18 @@ export default function Features() {
             </Reveal>
           ))}
         </div>
+
+        {showViewAllButton && (
+          <div className="mt-12 text-center">
+            <Link
+              href="/fitur"
+              className="inline-flex items-center gap-2 rounded-xl bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-primary-700"
+            >
+              Lihat Semua Fitur ({features.length})
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -11,7 +11,7 @@ export default function Home() {
     <main className="flex-1">
       <Navbar />
       <Hero />
-      <Features />
+      <Features limit={6} showViewAllButton />
       <HowItWorks />
       <Testimonials />
       <FAQ />
