@@ -29,7 +29,7 @@ export default function FiturPage() {
           </div>
         </section>
 
-        <Features showCategories />
+        <Features />
         <CTA />
       </main>
       <Footer />
