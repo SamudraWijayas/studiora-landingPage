@@ -31,7 +31,7 @@ const slides: ShowcaseSlide[] = [
     description:
       "Seluruh aktivitas akademik, keuangan SPP, ujian CBT, rapor digital, hingga komunikasi dengan wali murid terhubung dalam satu platform.",
     imageUrl:
-      "https://res.cloudinary.com/ppphwrqf/image/upload/v1797261355/Studiora__Sekolah_Lebih_Mudah.png",
+      "https://res.cloudinary.com/ppphwrqf/image/upload/v1797263397/Studiora_Smart_Education_Platform_Banner.png",
     imageAlt: "Studiora Sekolah Lebih Mudah",
   },
   {
@@ -42,6 +42,16 @@ const slides: ShowcaseSlide[] = [
       "Pantau kehadiran, aktivitas belajar mengajar, dan informasi sekolah secara langsung melalui aplikasi DiSekolahKu.",
     imageUrl:
       "https://res.cloudinary.com/ppphwrqf/image/upload/v1797261307/Orang_Tua_Pantau_Belajar_Real-Time.png",
+    imageAlt: "Studiora Sekolah Lebih Mudah",
+  },
+  {
+    id: "fitur",
+    badge: "Modul Sistem",
+    title: "Fitur Lengkap dalam Satu Aplikasi",
+    description:
+      "Mulai dari absensi, notifikasi, jadwal pelajaran, laporan pelanggaran hingga rekapan `kehadiran tersedia dalam satu platform.",
+    imageUrl:
+      "https://res.cloudinary.com/ppphwrqf/image/upload/v1797263952/Studiora_Smart_School_Attendance_Infographic.png",
     imageAlt: "Studiora Sekolah Lebih Mudah",
   },
 ];
